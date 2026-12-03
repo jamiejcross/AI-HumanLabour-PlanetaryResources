@@ -1,1 +1,135 @@
-# AI-HumanLabour-PlanetaryResources
+# AI uses Human Labour and Planetary Resources (AI-HL-PR)
+
+**An open attribution icon and label for acknowledging the use of AI**
+
+![AI uses Human Labour and Planetary Resources](AI-HL-PR-D-web-strip.jpg)
+
+---
+
+## Why this label exists
+
+In 2026 the European Commission released a set of icons for creators, publishers and other deployers of generative AI to mark AI-generated or AI-manipulated content. The icons support the transparency duties in Article 50(4) of the EU AI Act, which covers deepfakes and certain AI-generated text published on matters of public interest. Their stated aim is to help people recognise artificially generated material, protect public trust and reduce misinformation ([European Commission, 2026](https://digital-strategy.ec.europa.eu/en/policies/eu-icons-labelling-ai-generated-content)).
+
+The EU icons stop short. They describe whether content is fully AI-generated, partly AI-modified, or AI-assisted. They say nothing about what it took to make the output. That framing treats AI as a disembodied technical agent that simply "generates" text, images and sound.
+
+But AI is not immaterial. Every model and every query rests on human labour and planetary resources:
+
+- **Human labour.** Data workers label, annotate, rank and moderate the training data, often on low-paid and precarious platform work concentrated in the Global South. Writers, artists, researchers and ordinary internet users produced the text and images that models are trained on, usually without consent or payment. Engineers, technicians and warehouse, logistics and mining workers build and maintain the infrastructure.
+- **Planetary resources.** Training and running models consumes electricity, and data centres draw on fresh water for cooling. The hardware depends on extracted minerals and on land, and it ends up as electronic waste. These costs fall unevenly across places and communities, including the places where hyperscale data centres are now being built.
+
+This alternative label (AI-HL-PR) moves attribution from the **artefact** to the **supply chain**. 
+
+Saying "AI uses Human Labour and Planetary Resources" is not a confession or a boycott. It is a simple matter of accounting: a small, visible way to recognise that a piece of work made with AI drew on other people's labour and on the material resources of the planet.
+
+## What the label does (and does not) claim
+
+**It does:**
+
+- tell readers that AI was used in producing the work;
+- name the human and environmental inputs that AI use relies on;
+- encourage honest, routine disclosure in academic, creative, educational and public-facing work;
+- invite readers to ask what was involved, by whom, and at what cost.
+
+**It does not:**
+
+- quantify the energy, water, carbon or labour used by a particular piece of work;
+- replace the official EU icons, and using it does not demonstrate compliance with Article 50 of the AI Act or the Commission's Code of Practice on marking and labelling AI-generated content. If you are under those obligations, use the official disclosures as well;
+- imply that a work is low quality, dishonest or illegitimate.
+
+## Variants
+
+![Label variants](AI-HL-PR-variants-sheet.png)
+
+| Variant | File | Description | Suggested use |
+|---|---|---|---|
+| **A. Icon + text** | [`AI-HL-PR-A-icon-text.png`](AI-HL-PR-A-icon-text.png) | Black cube with black text on a light background | Print, documents, slide footers |
+| **B. Icon + banner** | [`AI-HL-PR-B-icon-banner.png`](AI-HL-PR-B-icon-banner.png) | Black cube with white text on a black bar | Web pages, README files, presentations |
+| **C. Reversed icon + banner** | [`AI-HL-PR-C-reversed-banner.png`](AI-HL-PR-C-reversed-banner.png) | White cube in a black square with white text on a black bar | Small sizes, busy or image backgrounds |
+| **D. Web strip** | [`AI-HL-PR-D-web-strip.jpg`](AI-HL-PR-D-web-strip.jpg) | Wide horizontal banner | Website headers or footers, email signatures, repository banners |
+| **Icon (black)** | [`AI-HL-PR-icon-black.png`](AI-HL-PR-icon-black.png) | Black cube on its own | Compact mark |
+| **Icon (reversed)** | [`AI-HL-PR-icon-reversed.png`](AI-HL-PR-icon-reversed.png) | White cube in a black square | Compact mark on dark or busy backgrounds |
+
+The two icon-only files can be used as compact marks, as long as the full label text appears nearby, for example in a caption, colophon or acknowledgements section.
+
+## Using the label alongside the EU icons
+
+AI-HL-PR is designed to sit **beside** the European Commission's icons, not to replace them. The EU icons say *what kind* of AI involvement there was. AI-HL-PR says *what that involvement drew on*. Together they give a fuller account.
+
+For convenience, this repository includes the Commission's icons in PNG format, unaltered:
+
+<p>
+  <img src="LABEL_AI_black.png" alt="EU icon: AI" height="48">
+  &nbsp;
+  <img src="LABEL_AI%20GENERATED_black.png" alt="EU icon: AI generated" height="48">
+  &nbsp;
+  <img src="LABEL_AI%20MODIFIED_black.png" alt="EU icon: AI modified" height="48">
+</p>
+
+| Icon | Use when | Black | White | Black, 50% transparent | White, 50% transparent |
+|---|---|---|---|---|---|
+| **Basic icon** | AI was involved, or you are adding your own text label or a second layer of information | [PNG](LABEL_AI_black.png) | [PNG](LABEL_AI_white.png) | [PNG](LABEL_AI_black%20transparent.png) | [PNG](LABEL_AI_white%20transparent.png) |
+| **Fully AI-generated** | The whole work was generated by AI, with no human-made elements beyond prompting | [PNG](LABEL_AI%20GENERATED_black.png) | [PNG](LABEL_AI%20GENERATED_white.png) | [PNG](LABEL_AI%20GENERATED_black%20transparent.png) | [PNG](LABEL_AI%20GENERATED_white%20transparent.png) |
+| **Partially AI-modified** | Existing human-made work was partly altered with AI | [PNG](LABEL_AI%20MODIFIED_black.png) | [PNG](LABEL_AI%20MODIFIED_white.png) | [PNG](LABEL_AI%20MODIFIED_black%20transparent.png) | [PNG](LABEL_AI%20MODIFIED_white%20transparent.png) |
+
+Each icon comes in four colour versions, following the Commission's set. Use black on light backgrounds and white on dark ones. The 50% transparent versions are for placing over images or video.
+
+These icons are the work of the European Commission, not of this project. The Commission makes them free for anyone to use and does not require attribution. Using them does not by itself show compliance with Article 50 of the AI Act, and using them as a non-signatory does not signal that you follow the Commission's Code of Practice. For the official files (including SVG) and guidance, see the [European Commission's page](https://digital-strategy.ec.europa.eu/en/policies/eu-icons-labelling-ai-generated-content).
+
+**Example pairing:**
+
+```html
+<img src="LABEL_AI%20GENERATED_black.png" alt="AI generated" height="32">
+<img src="AI-HL-PR-D-web-strip.jpg" alt="AI uses Human Labour and Planetary Resources" height="32">
+```
+
+## How to use it
+
+Following the display and accessibility principles in the EU guidance:
+
+1. **Make it visible early.** Place the label where readers will see it when they first meet the work: the title page, the header or footer of a web page, the first or last slide, or near the top of a README.
+2. **Do not hide it.** Avoid placing it under overlays, in collapsed sections or in tiny print.
+3. **Keep it with the work.** Embed it in the file or document so that it stays when the work is downloaded or shared.
+4. **Pair the icon with words.** The EU's user testing found that icons worked better with a text label. Always use the full phrase or put it close by.
+5. **Make it accessible.** Add alt text, for example:
+   `alt="AI uses Human Labour and Planetary Resources: this work was produced with the use of AI"`
+6. **Say more where you can.** A short statement adds a lot, for example: *"Drafted with the assistance of [tool/model]; edited and verified by the author."* Where possible, say which parts of the work involved AI.
+
+### Markdown
+
+```markdown
+![AI uses Human Labour and Planetary Resources](AI-HL-PR-D-web-strip.jpg)
+```
+
+### HTML
+
+```html
+<img src="AI-HL-PR-D-web-strip.jpg"
+     alt="AI uses Human Labour and Planetary Resources: this work was produced with the use of AI"
+     width="600">
+```
+
+### Suggested disclosure statement
+
+> This work was produced with the use of AI. AI uses human labour, including the often invisible work of data annotators, content moderators and the creators of training data, and planetary resources, including energy, water, minerals and land. We acknowledge these contributions and costs.
+
+## Further reading
+
+- European Commission (2026). *EU icons for labelling AI-generated content*. https://digital-strategy.ec.europa.eu/en/policies/eu-icons-labelling-ai-generated-content
+- Crawford, K. & Joler, V. (2018). *Anatomy of an AI System*. https://anatomyof.ai
+- Crawford, K. (2021). *Atlas of AI: Power, Politics, and the Planetary Costs of Artificial Intelligence*. Yale University Press.
+- International Energy Agency (2025). *Energy and AI*. https://www.iea.org/reports/energy-and-ai
+
+## Licence
+
+The icon and label are released under a [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) licence. You are free to use, share and adapt them. Please credit:
+
+> *"AI uses Human Labour and Planetary Resources" label by Jamie Cross, University of Glasgow.*
+
+This licence does not cover the `LABEL_AI…` files, which are the European Commission's icons and remain under the Commission's own terms. See [`LICENSE`](LICENSE) for details.
+
+## Author
+
+**Jamie Cross**, Professor of Social Anthropology, School of Social and Political Sciences, University of Glasgow
+ORCID: [0000-0002-0721-0786](https://orcid.org/0000-0002-0721-0786)
+
+Contributions, translations and suggested adaptations are welcome. Please open an issue or a pull request.
